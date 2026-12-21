@@ -14,7 +14,7 @@
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
 
 
-![Industrial Energy landing page](docs/images/00_landing.png)
+![Industrial Energy landing page](images/00_landing.png)
 
 </div>
 
@@ -76,7 +76,7 @@ The project is built on an **open industrial energy dataset** measured at a medi
 
 ## 🏗 Architecture
 
-![Data pipeline](docs/images/architecture.png)
+![Data pipeline](images/architecture.png)
 
 | Step | Tool | What happens |
 |---|---|---|
@@ -131,7 +131,7 @@ The prepared data is loaded into a dedicated database, **`EnergyDW`**, in a clea
 
 ## 🧩 Step 3: The Data Model
 
-![Star schema (ERD)](docs/images/data_model_erd.png)
+![Star schema (ERD)](images/Model.png)
 
 **What the diagram shows:** a classic **star schema** with one fact table and three dimensions. Each fact row links to exactly one asset, one date and one time slot.
 
@@ -155,7 +155,7 @@ The report has **six pages**, designed to be read in order: from the big picture
 
 ### 1️⃣ Overview
 
-![Overview](docs/images/01_overview.png)
+![Overview](images/01_overview.png)
 
 **What you see:** KPI cards (consumer energy, average daily energy, site peak demand, load factor, reliable data), monthly consumption with meter coverage, the daily trend with a 7-day moving average, **energy share by asset family**, and the **top 5 energy-consuming assets**. A summary line at the bottom names the top consumer, the idle waste and the annual saving potential.
 
@@ -167,7 +167,7 @@ The report has **six pages**, designed to be read in order: from the big picture
 
 ### 2️⃣ Asset Deep-Dive
 
-![Asset Deep-Dive](docs/images/02_asset_deep_dive.png)
+![Asset Deep-Dive](images/02_asset_deep_dive.png)
 
 **What you see:** average daily energy by asset, an **efficiency scatter** (daily energy vs load factor, colored by asset family), a performance and reliability table per asset (days with data, total energy, average daily energy, energy share), and the daily energy profile of any selected asset.
 
@@ -175,7 +175,7 @@ The report has **six pages**, designed to be read in order: from the big picture
 
 ### 3️⃣ Load Profile
 
-![Load Profile](docs/images/03_load_profile.png)
+![Load Profile](images/03_load_profile.png)
 
 **What you see:** an **hourly demand heatmap** (day of week vs hour), the **average load curve for weekdays vs weekends**, day vs night energy split by asset family, and monthly seasonality.
 
@@ -186,7 +186,7 @@ The report has **six pages**, designed to be read in order: from the big picture
 
 ### 4️⃣ Waste Radar
 
-![Waste Radar](docs/images/04_waste_radar.png)
+![Waste Radar](images/04_waste_radar.png)
 
 **What you see:** the operating-time split by machine state for each asset family, energy by machine state, the **top 10 assets by idle energy waste**, the daily idle waste trend, and an **actionable savings table** per asset (idle hours, idle energy, idle cost, saving cost). Filters for tariff, reduction and CO₂ let the scenario be changed.
 
@@ -197,7 +197,7 @@ The report has **six pages**, designed to be read in order: from the big picture
 
 ### 5️⃣ Data Trust
 
-![Data Trust](docs/images/05_data_trust.png)
+![Data Trust](images/05_data_trust.png)
 
 **What you see:** reliable data %, unreliable energy %, low-reliability assets, average data coverage, partial windows, a **reliability and coverage bar per asset**, a **monthly reliability heatmap by asset**, and a **data quality and gap audit** table (first and last window, days with data, coverage vs expected, zero-demand %, unreliable energy %).
 
@@ -208,7 +208,7 @@ The report has **six pages**, designed to be read in order: from the big picture
 
 ### 6️⃣ Forecasting
 
-![Forecasting](docs/images/06_forecasting.png)
+![Forecasting](images/06_forecasting.png)
 
 **What you see:** the **energy consumption forecast for the next 30 days** (the shaded band at the end of the series), a **demand anomaly detection** chart over time with unusual points marked in red, and a **demand vs rated** KPI.
 
