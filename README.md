@@ -23,18 +23,19 @@
 ## 📌 Table of Contents
 
 1. [Project Overview](#-project-overview)
-2. [The Data](#-the-data)
-3. [Architecture](#-architecture)
-4. [Step 1: Python and PyArrow](#-step-1-python-and-pyarrow)
-5. [Step 2: SQL Server](#-step-2-sql-server)
-6. [Step 3: The Data Model](#-step-3-the-data-model)
-7. [Step 4: The Power BI Report](#-step-4-the-power-bi-report)
-8. [Key Findings](#-key-findings)
-9. [Recommendations](#-recommendations)
-10. [Tech Stack](#-tech-stack)
-11. [Dataset and Attribution](#-dataset-and-attribution)
-12. [What This Repository Contains](#-what-this-repository-contains)
-13. [License and Contact](#-license-and-contact)
+2. [My Contribution](#-my-contribution-omar-mosaad)
+3. [The Data](#-the-data)
+4. [Architecture](#-architecture)
+5. [Step 1: Python and PyArrow](#-step-1-python-and-pyarrow)
+6. [Step 2: SQL Server](#-step-2-sql-server)
+7. [Step 3: The Data Model](#-step-3-the-data-model)
+8. [Step 4: The Power BI Report](#-step-4-the-power-bi-report)
+9. [Key Findings](#-key-findings)
+10. [Recommendations](#-recommendations)
+11. [Tech Stack](#-tech-stack)
+12. [Dataset and Attribution](#-dataset-and-attribution)
+13. [What This Repository Contains](#-what-this-repository-contains)
+14. [License and Contact](#-license-and-contact)
 
 ---
 
@@ -52,6 +53,15 @@ A factory consumes electricity every second of every day. The hard question is n
 - and **forecast** the next 30 days while flagging unusual demand.
 
 > **In one sentence:** reliable data turns into smarter energy decisions.
+
+---
+
+## 👤 My Contribution (Omar Mosaad)
+
+- **Data collection:** gathered the project's energy dataset.
+- **Data combination:** used **PyArrow** to combine the partitioned Parquet files into a single columnar table.
+- **Data cleaning:** cleaned and prepared the data for analysis.
+- **Dashboard:** built the Power BI dashboard.
 
 ---
 
