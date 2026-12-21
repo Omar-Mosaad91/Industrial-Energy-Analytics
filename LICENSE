@@ -1,0 +1,17 @@
+Copyright (c) 2026 Industrial Energy project authors.
+All rights reserved.
+
+The original content of this repository (text, images, diagrams and report
+screenshots) is made available for viewing and evaluation purposes only.
+
+No permission is granted to copy, modify, distribute, sublicense, sell or
+otherwise reuse any part of this original work, in whole or in part, without
+prior written permission from the authors.
+
+The dataset this project is built on is NOT covered by this notice. It belongs
+to its authors and is released under the Creative Commons Attribution 4.0
+International License (CC BY 4.0):
+Flynn, C.; Murphy, T.; Walsh, J.; Riordan, D. "An Open Industrial Energy
+Dataset with Asset-Level Measurements and High-Coverage 15-Minute Aggregates
+from a Manufacturing Facility." Data 2026, 11(5), 101.
+https://doi.org/10.3390/data11050101
